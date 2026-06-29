@@ -28,6 +28,7 @@ lib.makeScope pkgs.newScope (
     });
     graalvm-oracle_17 = self.callPackage ./graalvm-oracle { version = "17"; };
     graalvm-oracle = self.graalvm-oracle_25;
+    graalvm-oracle_21 = self.callPackage ./graalvm-oracle { version = "21"; };
   }
   // lib.optionalAttrs config.allowAliases {
     graalvm-oracle_22 = throw "GraalVM 22 is EOL, use a newer version instead";
